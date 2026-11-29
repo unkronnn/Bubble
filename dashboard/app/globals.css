@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+@import "./styles/fonts.style.css";
+@import "./styles/theme.style.css";
+@import "./styles/scrollbar.style.css";
+@import "./styles/charts.style.css";
+@import "./styles/table.style.css";
+@import "./styles/sidebar.style.css";
+@import "./styles/overlays.style.css";
+@import "./styles/button.style.css";
+
+@custom-variant rdark (&:is(.dark, .dark *));

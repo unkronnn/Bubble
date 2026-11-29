@@ -1,0 +1,10 @@
+@layer utilities {
+  [role='grid'] [role='rowheader'],
+  [role='grid'] [role='gridcell'] {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+  [role='grid'] {
+    overscroll-behavior-x: contain;
+  }
+}

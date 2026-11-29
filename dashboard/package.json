@@ -1,0 +1,47 @@
+{
+  "name": "bubble-telemetry",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack -p 4173 -H 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start -p 4173 -H 127.0.0.1",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@heroui/react": "^3.0.3",
+    "@heroui/styles": "^3.0.3",
+    "@number-flow/react": "^0.6.2",
+    "@solar-icons/react": "^1.1.0",
+    "@visx/curve": "^4.0.1-alpha.0",
+    "@visx/event": "^4.0.1-alpha.0",
+    "@visx/gradient": "^4.0.1-alpha.0",
+    "@visx/grid": "^4.0.1-alpha.0",
+    "@visx/group": "^4.0.1-alpha.0",
+    "@visx/pattern": "^4.0.1-alpha.0",
+    "@visx/responsive": "^4.0.1-alpha.0",
+    "@visx/scale": "^4.0.1-alpha.0",
+    "@visx/shape": "^4.0.1-alpha.0",
+    "clsx": "^2.1.1",
+    "d3-array": "^3.2.4",
+    "d3-shape": "^3.2.0",
+    "geist": "^1.7.1",
+    "motion": "^12.38.0",
+    "next": "16.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^2.6.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.4",
+    "@types/d3-array": "^3.2.2",
+    "@types/d3-shape": "^3.1.8",
+    "@types/node": "^20.9.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.5.23",
+    "tailwindcss": "^4.2.4",
+    "typescript": "^5.4.0"
+  }
+}
